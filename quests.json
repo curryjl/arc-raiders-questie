@@ -1,0 +1,1167 @@
+{
+  "quests": [
+    {
+      "name": "Picking Up The Pieces",
+      "objectives": [
+        "Visit any area on your map with a loot category icon",
+        "Loot 3 containers"
+      ],
+      "dependencies": [],
+      "locations": ["Hydroponic Dome Complex", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Rattler III", "80x Medium Ammo"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/picking-up-the-pieces-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Clearer Skies",
+      "objectives": [
+        "Destroy 3 ARC enemies",
+        "Get 3 ARC Alloy for Shani"
+      ],
+      "dependencies": [],
+      "locations": ["Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["3x Sterilized Bandage", "1x Light Shield Black Backpack Cosmetic (Hiker Color)"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/clearer-skies-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Trash Into Treasure",
+      "objectives": [
+        "Obtain 6 Wires",
+        "Obtain 1 Battery"
+      ],
+      "dependencies": [],
+      "locations": ["Research and Admin Building", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Tactical MK.1", "3x Adrenaline Shot"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/trash-into-treasure-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Off The Radar",
+      "objectives": [
+        "In one round: Visit a field depot",
+        "Repair the antenna on the roof of Field Depot"
+      ],
+      "dependencies": [],
+      "locations": ["Field Depot (Dam Battlegrounds, Spaceport, Buried City)"],
+      "steps": [],
+      "rewards": ["2x Defibrillator"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/off-the-radar-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "A Bad Feeling",
+      "objectives": [
+        "Find and search any ARC Probe or ARC Courier"
+      ],
+      "dependencies": [],
+      "locations": ["Dam Battlegrounds", "Spaceport", "Buried City"],
+      "steps": [],
+      "rewards": ["10x Metal parts", "5x Steel Spring", "5x Duct Tape"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/a-bad-feeling-quest-guide-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "The Right Tool",
+      "objectives": [
+        "Destroy a Fireball",
+        "Destroy a Hornet",
+        "Destroy a Turret"
+      ],
+      "dependencies": [],
+      "locations": ["Dam Battlegrounds", "Spaceport", "Buried City"],
+      "steps": [],
+      "rewards": ["Cheer Emote", "1x Stitcher II", "1x Extended Light Mag I"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/the-right-tool-quest-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Hatch Repairs",
+      "objectives": [
+        "Repair the leaking hydraulic pipes near a Raider Hatch",
+        "Search for a hatch key near the Raider hatch"
+      ],
+      "dependencies": [],
+      "locations": ["Raider Hatch (Dam Battlegrounds, Spaceport, Buried City)"],
+      "steps": [],
+      "rewards": ["1x Raider Hatch Key", "1x Binoculars"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/hatch-repairs-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Safe Passage",
+      "objectives": [
+        "Destroy 2 ARC enemies using any explosive grenade"
+      ],
+      "dependencies": [],
+      "locations": ["Research and Administration Building", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["5x Li'l Smoke Grenade", "3x Shrapnel Grenade", "3x Barricade Kit"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/safe-passage-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Down To Earth",
+      "objectives": [
+        "In one round: Visit a Field Depot",
+        "Deliver a Field Crate to a Supply Station",
+        "Collect the reward"
+      ],
+      "dependencies": [],
+      "locations": ["Field Depot (Dam Battlegrounds, Spaceport, Buried City)"],
+      "steps": [],
+      "rewards": ["1x Combat MK.1", "1x Medium Shield"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/down-to-earth-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "The Trifecta",
+      "objectives": [
+        "Destroy a Hornet",
+        "Get a Hornet Driver for Shani",
+        "Destroy a Snitch",
+        "Get a Snitch Scanner for Shani",
+        "Destroy a Wasp",
+        "Get a Wasp Driver for Shani"
+      ],
+      "dependencies": [],
+      "locations": ["Testing Annex building", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Dam Control Tower Key", "2x Defibrillator", "1x Raider Hatch Key"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/trifecta-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "A Better Use",
+      "objectives": [
+        "Request in a Supply Drop from a Call Station",
+        "Loot a Supply Drop"
+      ],
+      "dependencies": [],
+      "locations": ["Supply Call Station (Dam Battlegrounds, Spaceport, Buried City, Blue Gate)"],
+      "steps": [],
+      "rewards": ["1x Extended Light Mag I", "1x Stable Stock I", "1x Muzzle BrakeII"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/supply-call-stations-locations-a-better-use-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "What Goes Around",
+      "objectives": [
+        "Destroy any ARC enemy using a Fireball Burner"
+      ],
+      "dependencies": [],
+      "locations": ["Research and Administration building", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["3x Blaze Grenade", "2x Noisemaker Cans Backpack Attachment (Cosmetic)"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/arc-raiders-what-goes-around-quest-guide/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Sparks Fly",
+      "objectives": [
+        "Destroy a Hornet with a Trigger 'Nade or Snap Blast"
+      ],
+      "dependencies": [],
+      "locations": ["Dam Battlegrounds", "Spaceport", "Buried City", "Blue Gate"],
+      "steps": [],
+      "rewards": ["1x Trigger Nade Blueprint", "4x Crude Explosives", "2x Processor"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/sparks-fly-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Greasing Her Palms",
+      "objectives": [
+        "On Dam Battlegrounds, visit the Locked Room in the Water Treatment Control building",
+        "On Spaceport, scope out the rocket thrusters outside the Rocket Assembly",
+        "On Buried City, visit the barricaded area on floor 6 of the Space Travel Building"
+      ],
+      "dependencies": [],
+      "locations": ["Water Treatment Control building", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Lure Grenade Blueprint", "3x Speaker Component", "3x Electrical Components"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/greasing-her-palms-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "A First Foothold",
+      "objectives": [
+        "Stabilize the observation deck near the Ridgeline",
+        "Enable the comms terminal near the Olive Grove",
+        "Rotate the satellite dishes on the church roof, north of the Data Vault",
+        "Nail down the roof plates on the Raider structure near Trapper's Glade"
+      ],
+      "dependencies": [],
+      "locations": ["Ridgeline", "Blue Gate"],
+      "steps": [],
+      "rewards": ["3 Shrapnel Grenade", "3 Snap Blast Grenade", "3 Heavy Fuze Grenade"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/a-first-foothold-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Dormant Barons",
+      "objectives": [
+        "Loot a Baron husk"
+      ],
+      "dependencies": [],
+      "locations": ["South Swamp Outpost"],
+      "steps": [],
+      "rewards": ["3x Door Blocker", "3x Li'l Smoke Grenade"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/dormant-baron-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Mixed Signals",
+      "objectives": [
+        "Destroy an ARC Surveyor",
+        "Obtain 1 Surveyor Vault"
+      ],
+      "dependencies": [],
+      "locations": ["Dam Battlegrounds", "Spaceport", "Buried City"],
+      "steps": [],
+      "rewards": ["1x Photoelectric Cloak", "1x Raider Hatch Key"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/mixed-signals-quest-guide-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "What We Left Behind",
+      "objectives": [
+        "On Buried City, search 2 containers in the Raider Camp beneath the Parking Garage",
+        "On Dam Battlegrounds, search for anything significant in the South Swamp Outpost",
+        "On Spaceport, search for anything significant in Bilguun's Hideout, next to the Container Storage"
+      ],
+      "dependencies": [],
+      "locations": ["South Swamp Outpost", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Muzzle Brake II", "1x Vertical Grip II", "1x Stable Stock II"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/what-we-left-behind-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Doctor's Orders",
+      "objectives": [
+        "Obtain 2 Antiseptic",
+        "Obtain 1 Syringe",
+        "Obtain 1 Durable Cloth",
+        "Obtain 1 Great Mullein"
+      ],
+      "dependencies": [],
+      "locations": ["Pharmacy", "Buried City"],
+      "steps": [],
+      "rewards": ["3x Adrenaline Shot", "3xSterilized Bandage", "1x Surge Shield Recharger"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/doctors-orders-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Medical Merchandise",
+      "objectives": [
+        "On Spaceport, search 2 containers in the Departure Building's exam rooms",
+        "Search 3 containers in the Hospital in Buried City",
+        "On Dam Battlegrounds, search 2 containers in the Research & Administration building's medical room"
+      ],
+      "dependencies": [],
+      "locations": [
+        "Research & Administrator's Building, Dam Battlegrounds",
+        "Departure Building, Spaceport",
+        "Hospital, Buried City"
+      ],
+      "steps": [],
+      "rewards": ["1x Banana Backpack Charm (Cosmetic)", "3x Defibrillator", "2x Vita Shot"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/medical-merchandise-quest-guide-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "A Reveal in Ruins",
+      "objectives": [
+        "Search for an ESR Analyzer inside any pharmacy in Buried City",
+        "Deliver the ESR Analyzer to Lance"
+      ],
+      "dependencies": [],
+      "locations": ["Pharmacy", "Buried City"],
+      "steps": [],
+      "rewards": ["1x Tactical Mk. 3 (Healing)", "1x Surge Shield Recharger"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/a-reveal-in-ruins-quest-guide-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Broken Monument",
+      "objectives": [
+        "Reach the hallowed grounds by the Scrap Yard",
+        "Search for a compass near the broken-down vehicles",
+        "Search for the video tape near the cylindrical containers",
+        "Search for the old field rations in the Raider camp",
+        "Deliver the First Wave Tape to Tian Wen",
+        "Deliver First Wave Compass to Tian Wen",
+        "Deliver First Wave Rations to Tian Wen"
+      ],
+      "dependencies": [],
+      "locations": ["Scrapyard", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Arpeggio I", "1x Compensator II", "80x Medium Ammo"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/broken-monument-quest-guide-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Marked for Death",
+      "objectives": [
+        "Reach the Su Durante Warehouses in the Outskirts in Buried City"
+      ],
+      "dependencies": [],
+      "locations": ["Su Durante Warehouses", "Buried City"],
+      "steps": [],
+      "rewards": ["1x Shotgun Choke II", "1x Angled Grip II"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/marked-for-death-quest-guide-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Straight Record",
+      "objectives": [
+        "Reach Victory Ridge",
+        "Find the old EMP trap",
+        "Disable the first power switch",
+        "Disable the second power switch",
+        "Disable the third power switch",
+        "Shutdown the EMP trap"
+      ],
+      "dependencies": [],
+      "locations": ["Victory Ridge", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["5x Medium Gun Parts", "3x Advanced Mechanical Components"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/straight-record-quest-guide-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "A Lay of the Land",
+      "objectives": [
+        "Reach the Jiangsu Warehouse",
+        "Find the shipping notes in the foreman's office",
+        "Locate the scanners on the upper floor of Control Tower A6",
+        "Deliver 1 LiDAR Scanners to Shani"
+      ],
+      "dependencies": [],
+      "locations": ["Jiangsu Warehouse", "Spaceport"],
+      "steps": [],
+      "rewards": ["1x Dam Testing Annex Key", "3x Zipline", "2x Smoke Grenade"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/lay-of-the-land-quest-guide-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Market Correction",
+      "objectives": [
+        "Locate the cache near Marano Station"
+      ],
+      "dependencies": [],
+      "locations": ["Marano Station", "Buried City"],
+      "steps": [],
+      "rewards": ["1x Silencer II", "1x Extended Light Mag I", "1x Compensator I"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/market-correction-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Keeping the Memory",
+      "objectives": [
+        "Reach the wreckage in the Formicai Hills"
+      ],
+      "dependencies": [],
+      "locations": ["Formical Hills", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["5x Simple Gun Parts", "5x Duct Tape", "5x Magnet"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/keeping-the-memory-quest-guide-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Reduced to Rubble",
+      "objectives": [
+        "Take a photo of the Collapsed Highway",
+        "Go to the Broken Earth",
+        "Follow the trail of destruction through the Broken Earth",
+        "Investigate the unknown ARC machines"
+      ],
+      "dependencies": [],
+      "locations": ["Highway Collapse region", "The Blue Gate"],
+      "steps": [],
+      "rewards": ["1x Zipline", "3x Barricade Kit", "3x Doorblockers"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/reduced-to-rubble-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "With a Trace",
+      "objectives": [
+        "Reach the Barren Clearing",
+        "Find signs of who brought down the ARC machines"
+      ],
+      "dependencies": [],
+      "locations": ["Barren Clearing", "Blue Gate"],
+      "steps": [],
+      "rewards": ["1x Medium Shield"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/with-a-trace-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Eyes on the Prize",
+      "objectives": [
+        "Find the secluded roof terrace south-west of the Southern Station, look for blue tarps",
+        "Rewire the solar panel using 3 Wires"
+      ],
+      "dependencies": [],
+      "locations": ["Old Town", "Buried City"],
+      "steps": [],
+      "rewards": ["1x Extended Shotgun Mag II", "1x Extended Medium Mag II"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/eyes-on-the-prize-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Echoes of Victory Ridge",
+      "objectives": [
+        "Reach Victory Ridge",
+        "Retrieve the battle plans from the hideout under the broken highway",
+        "Deliver Major Aiva's Patch to Celeste"
+      ],
+      "dependencies": [],
+      "locations": ["Victory Ridge", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["6x Crude Explosives", "2x Processor", "1x Music Box"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/echoes-of-victory-ridge-quest-guide-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Industrial Espionage",
+      "objectives": [
+        "Find Tian Wen's weapon cache near the Gas Station in the Outskirts",
+        "Deliver the Burletta to the rival weapon cache"
+      ],
+      "dependencies": [],
+      "locations": ["Industrial Zone", "Buried City"],
+      "steps": [],
+      "rewards": ["3x Mechanical Components", "3x Simple Gun Parts"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/industrial-espionage-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Unexpected Initiative",
+      "objectives": [
+        "Reach the Grandioso Apartments in Buried City",
+        "Search for Fertilizer on the rooftop of the Grandioso Apartments",
+        "Reach Piazza Roma in Buried City",
+        "Search for a Water Pump in the broken rooftop gardens at Piazza Roma",
+        "Deliver a Water Pump to Tian Wen",
+        "Deliver Fertilizer to Tian Wen"
+      ],
+      "dependencies": [],
+      "locations": ["Industrial area", "Buried City"],
+      "steps": [],
+      "rewards": ["1x IL Toro I", "1x Shotgun Choke II"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/how-to-find-lemons-for-unexpected-initiatives-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "A Symbol of Unification",
+      "objectives": [
+        "Reach the Formicai Outpost in Dam Battlegrounds",
+        "Locate the flag at the Formicai Outpost",
+        "Hoist the flag on the small platform overlooking the red lake"
+      ],
+      "dependencies": [],
+      "locations": ["Formicai Outpost", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["3x Mod Components", "5x Duct Tape"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/a-symbol-of-unification-quest-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Celeste's Journals",
+      "objectives": [
+        "Retrieve Celeste's Journals from the South Swamp Outpost",
+        "Retrieve Celeste's Journals from the northern outpost overlooking the Red Lakes",
+        "Deliver 2 Journals to Celeste"
+      ],
+      "dependencies": [],
+      "locations": ["South Swamp Outpost", "Red Lake", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Magnetic Accelerator", "3x Heavy Gun Parts", "1x Exodus Modules"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/celestes-journal-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Back on Top",
+      "objectives": [
+        "On Dam Battlegrounds, mark the Pattern House",
+        "On The Blue Gate, mark the white lookout tower south of the Warehouse Complex",
+        "On Spaceport, mark the South Trench Tower",
+        "On Buried City, mark the building with the mural in the Buried Properties"
+      ],
+      "dependencies": [],
+      "locations": ["Dam Battlegrounds", "The Blue Gate", "Spaceport", "Buried City"],
+      "steps": [],
+      "rewards": ["1x Renegade I", "1x Stable Stock III", "80x Medium Ammo"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/back-on-top-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "The Major's Footlocker",
+      "objectives": [
+        "Search for Major Aiva's mementos in the apartments northwest of The Dam",
+        "Deliver Major Aiva's Mementos to Tian Wen"
+      ],
+      "dependencies": [],
+      "locations": ["Ruby Residences", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Hullcracker Blueprint"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/the-majors-footlocker-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Out of the Shadows",
+      "objectives": [
+        "Destroy a Rocketeer",
+        "Obtain a Rocketeer Driver"
+      ],
+      "dependencies": [],
+      "locations": ["Testing Annex Building", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["3x Surge Shield Recharger", "2x Wolfpack"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/out-of-the-shadows-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Eyes in the Sky",
+      "objectives": [
+        "On Dam Battlegrounds, install a LiDAR Scanner at the top of the Control Tower",
+        "On Spaceport, install a LiDAR Scanner at the Communications Tower",
+        "On Buried City, install a LiDAR Scanner on top of the Galleria sign"
+      ],
+      "dependencies": [],
+      "locations": ["Control Tower", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Vita Spray", "5x Yellow Light Stick"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/eyes-in-the-sky-quest-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Our Presence Up There",
+      "objectives": [
+        "Visit the Pattern House in The Dam",
+        "Find and interact with the Power Switch",
+        "Complete the antenna installation on the roof"
+      ],
+      "dependencies": [],
+      "locations": ["Pattern House", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Buried City Town Hall Key", "1x Raider Hatch Key", "1x Jolt Mine"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/our-presence-up-there-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Communication Hideout",
+      "objectives": [
+        "Reach the Red Tower in Old Town",
+        "Find missing battery cell",
+        "Install the battery cell in the Generator",
+        "Enable the power on the Generator",
+        "Boot the antenna terminal near the Red Tower"
+      ],
+      "dependencies": [],
+      "locations": ["Old Town", "Buried City"],
+      "steps": [],
+      "rewards": ["1x Anvil III", "40x Heavy Ammo"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/communication-hideout-quest-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "After Rain Comes",
+      "objectives": [
+        "Find the flooded solar panels nearby the Grandioso Apartments",
+        "Repair the solar panels using 5 Wires and 2 Batteries"
+      ],
+      "dependencies": [],
+      "locations": ["Grandioso Apartments", "Buried City"],
+      "steps": [],
+      "rewards": ["5x Blue Light Stick", "3x Antiseptic", "5x Durable Cloth"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/after-rain-comes-quest-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "A Balanced Harvest",
+      "objectives": [
+        "Go to the Research & Administration building",
+        "Locate Lab 1 on the upper floor above the reception"
+      ],
+      "dependencies": [],
+      "locations": ["Research & Administration building", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["3x Advanced Mechanical Components", "3x Medium Gun Parts", "10x Steel Spring"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/a-balanced-harvest-quest-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Untended Garden",
+      "objectives": [
+        "In one round: Go to the Hydroponic Dome Complex",
+        "Access the data archive in one of the domes",
+        "Upload the data to the computer terminal in any Field Depot"
+      ],
+      "dependencies": [],
+      "locations": ["Hydroponic Dome Complex", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["3x Advanced Mechanical Components", "3x Heavy Gun Parts", "5x Canister"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/untended-garden-quest-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "The Root of the Matter",
+      "objectives": [
+        "Go to the Research Building",
+        "Search for the seed vault in the 'room with a great view'",
+        "Deliver the Experimental Seed Sample to Celeste"
+      ],
+      "dependencies": [],
+      "locations": ["Research Building", "Buried City"],
+      "steps": [],
+      "rewards": ["3x Advanced Mechanical Components", "3x Heavy Gun Parts", "3x Canister"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/the-root-of-the-matter-quest-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Water Troubles",
+      "objectives": [
+        "Locate the Flood Access Tunnel under the Red Lake Balcony",
+        "Find the intake to the District's Water Supply",
+        "Sample the water"
+      ],
+      "dependencies": [],
+      "locations": ["Red Lake Berm", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["3x Mechanical Components", "3x Simple Gun Parts", "3x Steel Spring"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/water-troubles-quest-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Into the Fray",
+      "objectives": [
+        "Destroy a Leaper",
+        "Obtain a Leaper Pulse Unit"
+      ],
+      "dependencies": [],
+      "locations": ["Research & Administration Building", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1 Radio Renegade (cosmetic)", "1 Burgerboy (cosmetic)", "1 Vulcano III", "40x Shotgun Ammo"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/into-the-fray-quest-in-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Source of the Contamination",
+      "objectives": [
+        "Reach the Water Treatment Building in The Dam",
+        "Search for the Flood Spill Intake near the Swamp",
+        "Investigate any suspicious objects"
+      ],
+      "dependencies": [],
+      "locations": ["Water Treatment Plant", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["5x Steel Spring", "5x Duct Tape", "1x Mod Components"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/source-of-the-contamination-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Switching the Supply",
+      "objectives": [
+        "Find the tunnels under the Spaceport",
+        "Find and turn the valve in the tunnels under Spaceport"
+      ],
+      "dependencies": [],
+      "locations": ["Launch towers", "Spaceport"],
+      "steps": [],
+      "rewards": ["3x Synthesized Fuel"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/switching-the-supply-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "A Warm Place to Rest",
+      "objectives": [
+        "Locate the Abandoned Highway Camp",
+        "Search for any signs of survivors",
+        "Follow the red markers",
+        "Inspect the grave"
+      ],
+      "dependencies": [],
+      "locations": ["Abandoned Highway", "Buried City"],
+      "steps": [],
+      "rewards": ["3x Noisemaker", "5x Blue Light Stick"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/a-warm-place-to-rest-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Prescriptions of the Past",
+      "objectives": [
+        "Visit the Departure Building in Spaceport",
+        "Find the Medical Exam Room inside the Departure Building",
+        "Search for the records"
+      ],
+      "dependencies": [],
+      "locations": ["Departure Building", "Spaceport"],
+      "steps": [],
+      "rewards": ["1x Heavy Shield", "1x Tactical Mk. 3 (Healing)"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/prescriptions-of-the-past-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Power Out",
+      "objectives": [
+        "Find the Electrical Substation south of the Spaceport, next to the Checkpoint",
+        "Find any sign of the missing engineer",
+        "Carry the fuse/battery back to the Electrical Substation",
+        "Enable the power switch on the Fuse Box"
+      ],
+      "dependencies": [],
+      "locations": ["Electrical Substation", "Spaceport"],
+      "steps": [],
+      "rewards": ["5x Wires", "5x Explosive Compound", "5x Oil"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/power-out-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Flickering Threat",
+      "objectives": [
+        "Find the Generator Room",
+        "Repair the Generator",
+        "Find the Ventilation Shaft",
+        "Enable the power via the power switch underneath the stairs"
+      ],
+      "dependencies": [],
+      "locations": ["North Complex Elevator", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["5x Medium Gun Parts", "3x Advanced Mechanical Components"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/flickering-threat-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Bees!",
+      "objectives": [
+        "Reach the Olive Grove in Blue Gate",
+        "Search for bee hives around the Olive Grove"
+      ],
+      "dependencies": [],
+      "locations": ["Olive Grove", "The Blue Gate"],
+      "steps": [],
+      "rewards": ["1x Advanced Electrical Components", "3x Sensors"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/bees-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Espresso",
+      "objectives": [
+        "Find an espresso machine to salvage for spare parts",
+        "Get the Espresso Machine Parts for Apollo"
+      ],
+      "dependencies": [],
+      "locations": ["Plaza Rosa", "Buried City"],
+      "steps": [],
+      "rewards": ["1x Coffee Pot", "3x Adrenaline Shot"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/espresso-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Life of a Pharmacist",
+      "objectives": [
+        "Find the Arbusto Farmacia by the collapsed highway",
+        "Document the pharmacist's hobbies",
+        "Document the pharmacist's family",
+        "Document the pharmacist's taste",
+        "Document the pharmacist's skills"
+      ],
+      "dependencies": [],
+      "locations": ["Pharmacy", "Buried City"],
+      "steps": [],
+      "rewards": ["1x Defibrillator", "1x Surge Shield Recharger", "3x Sterilized Bandage"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/life-of-a-pharmacist-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Tribute to Toledo",
+      "objectives": [
+        "Get a Power Rod for Celeste"
+      ],
+      "dependencies": [],
+      "locations": ["Dam Battlegrounds", "The Blue Gate", "Spaceport", "Buried City"],
+      "steps": [],
+      "rewards": ["5x Magnet", "2x Advanced Mechanical Components", "3x Synthesized Fuel"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/tribute-to-toledo-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Digging Up Dirt",
+      "objectives": [
+        "Locate the Santa Maria Houses in Old Town",
+        "Locate the Dead Drop inside the courtyard"
+      ],
+      "dependencies": [],
+      "locations": ["Old Town", "Buried City"],
+      "steps": [],
+      "rewards": ["2x Advanced Electrical Components", "4x Speaker Component"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/digging-up-dirt-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Turnabout",
+      "objectives": [
+        "Go to the North Trench Tower",
+        "Locate and upload the blackmail files to Celeste"
+      ],
+      "dependencies": [],
+      "locations": ["North Trench Tower", "Spaceport"],
+      "steps": [],
+      "rewards": ["2x Heavy Gun Parts", "2x Medium Gun Parts"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/turnabout-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Building a Library",
+      "objectives": [
+        "Locate the Library in the City Center",
+        "Find 1 romance book",
+        "Find 1 detective book",
+        "Find 1 adventure book",
+        "Deliver 3 books to Apollo"
+      ],
+      "dependencies": [],
+      "locations": ["Library building", "Buried City"],
+      "steps": [],
+      "rewards": ["1x Jolt Mine", "1x Heavy Fuze Grenade"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/building-a-library-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "A New Type of Plant",
+      "objectives": [
+        "Search for the new plant near the Baron Husk in the Old Battleground",
+        "Deliver the Possibly Toxic Plant to Lance"
+      ],
+      "dependencies": [],
+      "locations": ["Baron Husk", "Dam Battlegrounds"],
+      "steps": [],
+      "rewards": ["1x Vita Shot", "5x Antiseptic"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/a-new-type-of-plant-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Armored Transports",
+      "objectives": [
+        "Reach the Checkpoint",
+        "Search the Guard huts for a Armored Patrol Key Card",
+        "Reach the Traffic Tunnel near the Blue Gate Checkpoint",
+        "Find and unlock the rear door of an armored patrol car"
+      ],
+      "dependencies": [],
+      "locations": ["Headhouse", "The Blue Gate"],
+      "steps": [],
+      "rewards": ["3x Smoke Grenade", "3x Defibrillator"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/armored-transports-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Lost in Transmission",
+      "objectives": [
+        "In one round: Visit Control Tower A6",
+        "Reach the top of Control Tower A6"
+      ],
+      "dependencies": [],
+      "locations": ["Control Tower A6", "Spaceport"],
+      "steps": [],
+      "rewards": ["1x Snap Hook"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/lost-in-transmission-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+{
+      "name": "Snap and Salvage",
+      "objectives": [
+        "Take a Photo of any of the Rovers in the Sandbox",
+        "Search the papers in the Security Checkpoint room by the Lobby",
+        "Deliver a Magnetron to Tian Wen",
+        "Deliver a Flow Controller to Tian Wen"
+      ],
+      "dependencies": [],
+      "locations": ["Stella Montis"],
+      "steps": [],
+      "rewards": ["1x Burletta III", "1x Silencer II", "1x Extended Light Mag II", "100x Light Ammo"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/snap-and-salvage-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "In My Image Quest",
+      "objectives": [
+        "Deploy into Stella Montis",
+        "Find and search 3 Androids"
+      ],
+      "dependencies": [],
+      "locations": ["Stella Montis"],
+      "steps": [],
+      "rewards": ["2x Looting Mk. 2", "5x Green Light Stick", "3x Defibrillator"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/in-my-image-quest-guide-all-android-locations-on-stella-montis-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Cold Storage",
+      "objectives": [
+        "Search any J Kozma Ventures container",
+        "Deliver the Rare Books to Shani"
+      ],
+      "dependencies": [],
+      "locations": ["Stella Montis"],
+      "steps": [],
+      "rewards": ["3x Gas Mine", "1x Raider Hatch Key"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/cold-storage-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+{
+      "name": "A Toxic Trail Quest",
+      "objectives": [
+        "Return to the Water Intake below the Water Treatment Control building",
+        "Search the swamp for traces of the barrel's origins",
+        "Take a photo of the barrel truck",
+        "Search the truck for clues about the saboteur's identity"
+      ],
+      "dependencies": [],
+      "locations": ["Spaceport"],
+      "steps": [],
+      "rewards": ["Tactical Mk.2 Augment", "Zipline ×3", "Pulse Mine x3", "Gas Mine x3"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/a-toxic-trail-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "The Stench of Corruption Quest",
+      "objectives": [
+        "Get the Flushing Terminal Key from the Departure Building's locker area",
+        "Go to the tunnel beneath the Spaceport, and override the bypass protocol using the key on the Flushing Terminal"
+      ],
+      "dependencies": [],
+      "locations": ["Spaceport"],
+      "steps": [],
+      "rewards": ["1x Warden Outfit"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/the-stench-of-corruption-quest-guide-unlock-warden-outfit-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "The Clean Dream",
+      "objectives": [
+        "Search 4 containers in the underground tunnels on Spaceport",
+        "Find and monitor any Filtration System in the tunnels",
+        "Visit the Maintenance Bunker on Blue Gate",
+        "Monitor the Purification System in the bunker",
+        "Find and photograph the blueprints in the bunker"
+      ],
+      "dependencies": [],
+      "locations": ["Spaceport"],
+      "steps": [],
+      "rewards": ["Deadline x1", "Showstopper x3", "Heavy Fuze Grenade x3"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/the-clean-dream-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Paving the Way Quest",
+      "objectives": [
+        "Must enter an ENLICA building and interact with the research's note",
+        "Go to Piazza Roma, head to the apartment block over the Convinio",
+        "Go to the garden area on the rooftop and then head back inside to find the researcher's flat and retrieve data"
+      ],
+      "dependencies": [],
+      "locations": ["Buried City"],
+      "steps": [],
+      "rewards": ["1x Raider Key", "3x Seeker Grenade", "1x Advanced Electrical Components"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/paving-the-way-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Deciphering the Data",
+      "objectives": [
+        "Use the Magnetic Decryptor in the Fuel Control Building",
+        "Reach the Arrival Building in Spaceport",
+        "Use the Magnetic Decryptor on the top floor of the Arrival Building"
+      ],
+      "dependencies": [],
+      "locations": ["Spaceport"],
+      "steps": [],
+      "rewards": ["x3 Defibrillator", "x3 Trailblazer Grenade"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/deciphering-the-data-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Groundbreaking",
+      "objectives": [
+        "Gain access to the secured room at Pilgrim's Peak",
+        "Investigate the area to uncover construction related documents",
+        "Identify the building referenced on the whiteboard",
+        "Take a photo of the deserted housing project"
+      ],
+      "dependencies": [],
+      "locations": ["Blue Gate"],
+      "steps": [],
+      "rewards": ["1x Power Rod", "1x Warden Skin (color variant)"],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/groundbreaking-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Combat Recon",
+      "objectives": [
+        "Scope out a cover spot in the Parking Garage staircases",
+        "Scope out a cover spot in the bushes near Marano Park",
+        "Scope out a cover spot in the attics around Main Street",
+        "Destroy two Spotters",
+        "Deliver a Spotter Relay to Shani"
+      ],
+      "dependencies": [],
+      "locations": ["Buried City"],
+      "steps": [],
+      "rewards": [],
+      "images": [],
+      "guide_link": "https://www.ign.com/wikis/arc-raiders/How_to_Complete_Combat_Recon",
+      "status": "Not Started",
+      "notes": ""
+    }
+  ]
+}
