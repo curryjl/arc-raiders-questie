@@ -1162,6 +1162,73 @@
       "guide_link": "https://www.ign.com/wikis/arc-raiders/How_to_Complete_Combat_Recon",
       "status": "Not Started",
       "notes": ""
+    },
+    {
+      "name": "A Prime Specimen",
+      "objectives": [
+        "Two ARC Powercells",
+        "Interact with any ARC Deforestor, and loot it"
+      ],
+      "dependencies": [],
+      "locations": ["Blue Gate"],
+      "steps": [],
+      "rewards": [],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/a-prime-specimen-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "The League",
+      "objectives": [
+      ],
+      "dependencies": [],
+      "locations": [],
+      "steps": [],
+      "rewards": [],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/the-league-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "On Deaf Ears",
+      "objectives": [
+      ],
+      "dependencies": [],
+      "locations": [],
+      "steps": [],
+      "rewards": [],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/on-deaf-ears-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Bombing Run",
+      "objectives": [
+      ],
+      "dependencies": [],
+      "locations": [],
+      "steps": [],
+      "rewards": [],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/bombing-run-quest-guide-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
+    },
+    {
+      "name": "Movie Night",
+      "objectives": [
+      ],
+      "dependencies": [],
+      "locations": [],
+      "steps": [],
+      "rewards": [],
+      "images": [],
+      "guide_link": "https://patchcrazy.co.uk/movie-night-quest-guide-portable-tv-location-arc-raiders/",
+      "status": "Not Started",
+      "notes": ""
     }
   ]
 }
